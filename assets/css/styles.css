@@ -17,6 +17,14 @@ Invariants: Grid-based video groupings collapse cleanly to one column on mobile.
   font-family: 'Michroma';
   font-size: 2.5rem;
 }
+
+/* Shrink the name with the window so it fits the narrow sidebar on small laptops. */
+@media screen and (min-width: 720px) {
+  .sidebar__introduction-title a {
+    font-size: clamp(1.4rem, 1.9vw, 2.5rem);
+  }
+}
+
 .post__content h1 {
   font-family: 'Michroma';
   font-size: 2.8rem;
@@ -104,7 +112,7 @@ Invariants: Grid-based video groupings collapse cleanly to one column on mobile.
   clear: both;
 }
 
-@media screen and (min-width: 961px) {
+@media screen and (min-width: 720px) {
   .post__content figure.embed--narrow {
     max-width: 75%;
   }
@@ -125,4 +133,19 @@ Invariants: Grid-based video groupings collapse cleanly to one column on mobile.
   .post__content .media-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+.post__content .intro {
+  max-width: 64rem;
+  margin-bottom: 4rem;
+}
+
+.post__content .intro p:first-child {
+  font-size: 2.2rem;
+  line-height: 1.4;
+  color: #d2d7d7;
+}
+
+.post__content .intro li {
+  margin-bottom: 0.6rem;
 }

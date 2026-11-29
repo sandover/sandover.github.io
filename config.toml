@@ -1,6 +1,6 @@
 baseURL = 'https://brandonharvey.io/'
 languageCode = 'en-us'
-title = 'Brandon Harvey, Los Angeles, CA'
+title = 'Brandon Harvey: technology and product leader, Pasadena'
 theme = "anatole"
 enableEmoji = true
 ignoreLogs = ['warning-home-page-is-leaf-bundle']
@@ -9,12 +9,12 @@ ignoreLogs = ['warning-home-page-is-leaf-bundle']
 title = "Brandon Harvey"
 author = "Brandon Harvey"
 description = """
-☼
+technology & product leader · software builder · pasadena
 """
 # profilePicture = "images/glitch-crab.png"
 profilePicture = "svg/sun-solid.svg"
 sidebarExtraImage = "images/brandon-profile-pic-2024.jpeg"
-sidebarExtraImageAlt = "Glitch crab illustration"
+sidebarExtraImageAlt = "Photo of Brandon Harvey"
 displayMode = "dark"
 # disableThemeSwitcher = true # Theme switcher is enabled by default
 contentratio = 0.75

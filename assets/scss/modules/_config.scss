@@ -1,0 +1,42 @@
+// Copy of the theme's _config.scss with a lower desktop breakpoint (theme: 961px),
+// so laptop and tablet-landscape windows keep the sidebar layout.
+
+@mixin desktop {
+  @media screen and (min-width: 720px) {
+    @content;
+  }
+}
+
+@mixin widescreen {
+  @media screen and (min-width: 1921px) {
+    @content;
+  }
+}
+
+@mixin print {
+  @media print {
+    @content;
+  }
+}
+
+@mixin desktop_and_print {
+  @include desktop {
+    @content;
+  }
+
+  @include print {
+    @content;
+  }
+}
+
+@mixin ltr {
+  @if $text-direction == ltr {
+    @content;
+  }
+}
+
+@mixin rtl {
+  @if $text-direction == rtl {
+    @content;
+  }
+}

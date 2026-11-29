@@ -9,6 +9,9 @@
     {{ end }}"
   >
     <div class="post__content">
+      {{- with .Params.intro -}}
+        <div class="intro">{{ . | markdownify }}</div>
+      {{- end -}}
       {{- if eq .Params.toc true -}}
         <h3>h i g h l i g h t s</h3>
         {{ .TableOfContents }}

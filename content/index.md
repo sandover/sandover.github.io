@@ -1,8 +1,14 @@
 ---
-title: "Brandon Harvey, Los Angeles, CA"
+title: "Brandon Harvey: technology and product leader, Pasadena"
 date: 2022-05-18T11:29:03-07:00
 draft: false
 toc: true
+intro: |
+  I've spent 25 years working different sides of the software craft: invention, design, engineering, team leadership, and product management.
+
+  The connecting thread has been innovation: new formats like multi-touch pixel walls, gesture and spatial computing, AR and VR products, and lately, building with and for AI agents.
+
+  I'm open to collaborations -- [Reach out](https://www.linkedin.com/in/sandover).
 ---
 
 &nbsp;
@@ -13,8 +19,6 @@ toc: true
 
 # strike valley studio :: consulting
 
-I’ve spent my career working every side of the software craft: invention, design, engineering, architecture, team leadership, product management, and strategy.
-
 AI tightens the loop between intent and execution. Capturing this advantage requires new approaches. I started [Strike Valley Studio](https://www.strikevalley.studio) to help companies build and adapt for this moment.
 
 If you want to build AI-powered software, rewire workflows for AI, or help your team work differently — [reach out](https://www.linkedin.com/in/sandover).
@@ -23,11 +27,11 @@ If you want to build AI-powered software, rewire workflows for AI, or help your 
 
 ## shipped work
 
-- [plasmite](https://github.com/sandover/plasmite) — interprocess communication via persistent, disk-backed message channels. Local IPC doesn't require a broker or a daemon. Zero-copy memory-mapped reads hit ~600k msg/sec while surviving crashes. Bindings for Rust, Python, Go, Node, and C.
+- [plasmite](https://github.com/sandover/plasmite) — easy interprocess communication for programs, people, and agents. Messages are plain JSON, in channels that live on disk, so they outlast the programs that send them. Works locally without a broker or daemon, and across machines with the same commands. Libraries for Rust, Python, Go, Node, and C, plus an MCP server for connecting agent teams.
 
-- [ergo](https://github.com/sandover/ergo) — a planning CLI for AI coding agents. Claude Code, Codex, and friends can use ergo to break work into epics and a task graph. Plans are stored as simple, append-only JSONL in your repo. Concurrency-safe, fast, and easy to adopt as a one-liner in AGENTS.md. [~25 stars on GitHub.](https://github.com/sandover/ergo/stargazers)
+- [ergo](https://github.com/sandover/ergo) — a planning CLI for AI coding agents. Claude Code, Codex, and friends can use ergo to break work into epics and a task graph. Plans are stored as simple, append-only JSONL in your repo. Concurrency-safe, fast, and easy to adopt as a one-liner in AGENTS.md. 50 stars and 9 forks on GitHub.
 
-- [superconnect](https://github.com/bitovi/superconnect) (*client project*) — AI-powered code generator tool to create [Figma Code Connect](https://developers.figma.com/docs/code-connect/) mappings.
+- [superconnect](https://github.com/bitovi/superconnect) (*client project*) — AI-powered code generator tool to create [Figma Code Connect](https://developers.figma.com/docs/code-connect/) mappings. 24 stars on GitHub.
 
 
 &nbsp;
@@ -51,7 +55,7 @@ In a visiting role at [SoftMax](https://softmax.com/), an AI startup doing resea
 
 {{< figure src="images/supernatural-hero.jpg" alt="supernatural" class="right small" >}}
 
-**Product Manager** at Supernatural (VR fitness, acquired by Meta) *(2022-2025)*.
+**Product Manager** at Supernatural (VR fitness, acquired by Meta).
 
 The most interesting work here was a 0 → 1 exploration of AI-powered coaching for Meta smart glasses. Instead of pre-recorded workouts, we prototyped dynamically-generated audio coaching that adapts to the user's workout in real time. In under a quarter we created new cross-org partnerships, delivered three distinct and detailed product visions, and broke ground on the first functional prototype.
 
@@ -65,9 +69,9 @@ I also led foundational work behind multi-player workouts (“[Supernatural Toge
 ---
 # magnopus :: product engineering
 
-**Director of Engineering for Product** at Magnopus *(2020-2022)*. I built the US side of the company’s first product team, starting in the middle of the pandemic.
+**Director of Engineering for Product** at Magnopus. I built the US side of the company’s first product team, starting in the middle of the pandemic.
 
-The goal was not just to ship software (which we did — our AR app & platform OKO was named a [Time Best Invention of 2022](https://time.com/collection/best-inventions-2022/6229833/magnopus-connected-spaces/).) but to establish a durable way of working suited to ongoing product development, as distinct from the cadence of client work. The workflows I put in place helped our new cross-functional teams move quickly and deliver with rigor. 
+The goal was not just to ship software (which we did — our AR app & platform OKO was named a [Time Best Invention of 2022](https://time.com/collection/best-inventions-2022/6229833/magnopus-connected-spaces/)) but to establish a durable way of working suited to ongoing product development, as distinct from the cadence of client work. The workflows I put in place helped our new cross-functional teams move quickly and deliver with rigor. 
 
 I also designed and led a structured product R&D process around the "spatial office" — how to better integrate in-office and remote work, using spatial awareness. We started with broad cross-functional brainstorming, downselected and matured the strongest ideas, then built in order to learn. Within about 90 days we activated the first prototype, an experiment in lowering barriers to serendipitous collaboration. The system would detect in-office clusters of co-located people and generate a communication channel for them, allowing remote colleagues to hail or join the conversation. 
 
@@ -78,13 +82,15 @@ We explored several prototypes this way. None shipped as products, but the proce
 &nbsp;
 
 ---
-# oblong industries :: mezzanine
+# oblong industries
+
+## mezzanine
 
 {{< vimeo_narrow 126761247 "right small" >}}
 Early version of Mezzanine circa 2015.
 {{< /vimeo_narrow >}}
 
-**Product Manager for Mezzanine** *(2018-2020)*, an immersive meeting product that let distributed teams connect their rooms and collaborate as if in the same space.
+**Product Manager for Mezzanine**, an immersive meeting product that let distributed teams connect their rooms and collaborate as if in the same space.
 
 Mezzanine was a flexible digital canvas — multiple data streams in any layout, integrated with digital and analog whiteboards and a range of videoconferencing systems. It found a market with a long list of Fortune 500 customers and featured forms of interaction unique in this product category.
 
@@ -95,9 +101,9 @@ I drove measurable improvements to core usability and led a radically simpler Me
 &nbsp;
 
 ---
-# oblong industries :: client solutions
+## client solutions
 
-**Director of Engineering, Client Solutions** *(2010-2018)*. I grew and led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
+**Director of Engineering, Client Solutions**. I led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
 
 With less than a tenth of company headcount, the group regularly earned a much larger fraction of company revenue. I contributed individually, defined technical architecture, managed client relationships, and managed the team.
 
@@ -114,13 +120,11 @@ With less than a tenth of company headcount, the group regularly earned a much l
 
 
 ---
-# oblong industries :: ibm watson experience centers
+## ibm watson experience centers
 
-{{< vimeo_narrow 410471801 "right small" >}}
-IBM-produced promotional video.
-{{< /vimeo_narrow >}}
+<!-- disabled video (needs Vimeo privacy fix): vimeo_narrow 410471801, IBM-produced promotional video -->
 
-The Client Solutions team's flagship work: a series of IBM Watson Experience Centers in New York, San Francisco, Cambridge, and Munich *(2013-2020)*. IBM used them to educate customers and constituents about machine learning — through dynamic, interactive visualizations and experiential setpieces.
+The Client Solutions team's flagship work: a series of IBM Watson Experience Centers in New York, San Francisco, Cambridge, and Munich. IBM used them to educate customers and constituents about machine learning — through dynamic, interactive visualizations and experiential setpieces.
 
 The centers featured large pixel walls and immersion rooms in various configurations. Interaction happened via touch, spatial pointing devices, voice, and proximity.
 
@@ -134,7 +138,7 @@ These [UX Design Award-winning](https://ux-design-awards.com/en/gewinner/ibm-wat
 &nbsp;
 
 ---
-# oblong industries :: process
+## process
 
 The team maintained sustainable workloads, low turnover, and a track record of on-time delivery.
 
@@ -147,52 +151,51 @@ Most of the client work can't be shared, but these videos give a sense of the pr
 <!-- disabled video: vimeo_narrow 553868286 -->
 <!-- bands -->
 <!-- disabled video: vimeo_narrow 554106976 -->
-{{< video_grid >}}
 <!-- flycity  -->
-{{< vimeo_narrow 554094766 "small" />}}
+<!-- disabled video: vimeo_narrow 554094766 -->
 <!-- brain -->
-{{< vimeo_narrow 553839256 "small" />}}
-{{< vimeo_narrow 553839214 "small" />}}
+<!-- disabled video: vimeo_narrow 553839256 -->
+<!-- disabled video: vimeo_narrow 553839214 -->
 <!-- seismo  -->
 <!-- disabled video: vimeo_narrow 410015034 -->
 <!-- TED talks -->
-{{< vimeo_narrow 553867938 "small" />}}
+<!-- disabled video: vimeo_narrow 553867938 -->
 <!-- disabled video: vimeo_narrow 554104942 -->
 <!-- botty mc botface -->
 <!-- disabled video: vimeo_narrow 553749883 -->
 <!-- text flow -->
 <!-- disabled video: vimeo_narrow 552243800 -->
 <!-- McK -->
-{{< vimeo_narrow 554158410 "small" />}}
-{{< /video_grid >}}
+<!-- disabled video: vimeo_narrow 554158410 -->
+
+{{< vimeo_narrow 410829575 />}}
 
 &nbsp;
 
 &nbsp;
 
 ---
-# oblong industries :: greenhouse sdk
+## greenhouse sdk
 
-I was one a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
+**Software Engineer**. I was a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
 
 Oblong's clients came to rely on it, and it was [made available to the public](https://web.archive.org/web/20140702024803/http://greenhouse.oblong.com/) as well. The Client Solutions team used Greenhouse in production for over 5 years.
 
-{{< video_grid >}}
-{{< vimeo_narrow 553841461 "small" />}}
+<!-- disabled video: vimeo_narrow 553841461 -->
+<!-- disabled video: vimeo_narrow 553837636 -->
 
-{{< vimeo_narrow 553837636 "small" />}}
-{{< /video_grid >}}
+{{< vimeo_narrow 414911392 />}}
 
 &nbsp;
 
 &nbsp;
 
 ---
-# oblong industries :: saudi aramco
+## saudi aramco
 
 {{< vimeo_narrow 280249075 "right small" />}}
 
-An immersive geology visualization and simulation application built on Oblong's g-speak platform, controllable via gesture gloves, touchscreens, mobile devices, or web interfaces *(2010-2012)*. This video shows me demonstrating work in progress on a miniature version of the real, much larger system in Dhahran, Saudi Arabia.
+An immersive geology visualization and simulation application built on Oblong's g-speak platform, controllable via gesture gloves, touchscreens, mobile devices, or web interfaces. This video shows me demonstrating work in progress on a miniature version of the real, much larger system in Dhahran, Saudi Arabia.
 
 &nbsp;
 
@@ -214,10 +217,10 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 
 ## wall :: publications & coverage
 - [O'Hare Gets Interactive Screen](https://www.wired.com/2006/05/ohare-gets-inte/), Wired, 2006 
-- [Accenture Pushes the Interactive Wall](https://www.zdnet.com/pictures/photos-accenture-pushes-the-interactive-wall/), ZDNet, 2006
-- [New Accenture Technology Lands at O’Hare International Airport](https://newsroom.accenture.com/news/new-accenture-technology-lands-at-ohare-international-airport.htm), Accenture press release, 2006  
+- [Accenture Pushes the Interactive Wall](https://web.archive.org/web/20210924235623/https://www.zdnet.com/pictures/photos-accenture-pushes-the-interactive-wall/), ZDNet, 2006
+- [New Accenture Technology Lands at O’Hare International Airport](https://web.archive.org/web/20230924004554/https://newsroom.accenture.com/news/new-accenture-technology-lands-at-ohare-international-airport.htm), Accenture press release, 2006  
 - [Minority Report Touch Screen Now Available](https://www.thegenretraveler.com/sci-fi/minority-report-touch-screen-now-available/), The Genre Traveler, 2006  
-- [Accenture's Serious Games](https://www.elianealhadeff.com/2009/10/accentures-serious-games.html), 2009 
+- [Accenture's Serious Games](https://web.archive.org/web/20240128120207/https://www.elianealhadeff.com/2009/10/accentures-serious-games.html), 2009 
 - [HCI research at Accenture Technology Labs](https://dl.acm.org/doi/10.1145/1358628.1358901)
  
 &nbsp;
@@ -238,7 +241,22 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 
 
 ---
-# art :: sagrada perihelia
+# education
+
+- Cornell University, English, Master of Arts
+- University of Utah, Computer Science, Bachelor of Science
+- University of Utah, English, Bachelor of Arts
+
+
+&nbsp;
+
+&nbsp;
+
+
+---
+# beyond work
+
+## art :: sagrada perihelia
 
 An experiment in buoyant architecture, this piece was created for Burning Man 2019 and partly supported by a [Black Rock City Honorarium Grant](https://burningman.org/about/history/brc-history/event-archives/2019-event-archive/2019-art-installations/). The larger balloon is 8 feet in diameter and lit from inside by a large LED filament we created. The hundred other balloons are also lit from within by LEDs, but the delicate visual effect of this doesn't photograph well. Guess you had to be there! :) More details available at the [art project blog/newsletter](https://kraken.substack.com/). (On the landing page, click "Let me read it first".)
 
@@ -263,7 +281,7 @@ An experiment in buoyant architecture, this piece was created for Burning Man 20
 
 
 ---
-# music
+## music
 
 ==> Listen to [the cassandras](https://open.spotify.com/artist/1TagTPPJb4jhUliMdF8yik?si=V0QvhnYlQsa93vApsOKwJA) on Spotify.
 
@@ -275,20 +293,7 @@ An experiment in buoyant architecture, this piece was created for Burning Man 20
 
 
 ---
-# education
-
-- Cornell University, English, Master of Arts
-- University of Utah, Computer Science, Bachelor of Science
-- University of Utah, English, Bachelor of Arts
-
-
-&nbsp;
-
-&nbsp;
-
-
----
-# blog
+## blog
 
 A little blogging from time to time, [as a treat](https://kraken.substack.com).
 
