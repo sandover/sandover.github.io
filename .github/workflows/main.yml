@@ -16,6 +16,9 @@ jobs:
           hugo-version: '0.169.0'
           extended: true
 
+      - name: Setup Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Build
         run: hugo --minify --printI18nWarnings --printPathWarnings --printUnusedTemplates
 
