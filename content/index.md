@@ -17,11 +17,43 @@ intro: |
 
 ---
 
+# fourier partners
+
+**Director of AI Enablement** at Fourier Partners.
+
+For a global sports data company, we interviewed more than 30 people, from engineers to executives, about how their technology organization works. I synthesized the interviews and wrote much of the final report: a two-year plan to turn the company into a platform business, covering product strategy, ownership and decision-making, offshore delivery, and AI adoption across the company.
+
+For a healthcare marketing agency, I co-developed a system that manages the connections between marketing claims and medical source material. It has three parts: a Node and Postgres back end on Google Cloud, an Adobe Acrobat plugin for creating and managing annotations and the links between documents, and a web app.
+
+I also designed and built the system's agentic document pipeline. It reads the notes in a PDF's margins, finds the passages they point to, and locates the same passages in a newer version of the document, using OCR and semantic matching. To harden it for production, I built evals to measure its accuracy, observability and cost tracking, and a visualizer for reviewing its work.
+
+&nbsp;
+
+&nbsp;
+
+---
+
+# consulting
+
+As an independent consultant, I worked with two parts of [Keyloop](https://www.keyloop.com), which makes software for car dealers and manufacturers.
+
+For the product organization, I interviewed product managers about how they work, then gave a talk on AI and the PM job to the whole product org, including the CTO and CPO. It covered a few core concepts for thinking clearly about AI, where the technology is headed, and how to use it on the hard parts of product work.
+
+For the Chief Revenue Officer, I interviewed 16 people, from individual sellers to the CIO, about where AI could help. The report traced how a deal moves through the company, showed where sellers lose time (and sometimes deals), and recommended two first projects, the groundwork needed to make them succeed, and six decisions for leadership.
+
+&nbsp;
+
+&nbsp;
+
+---
+
 # shipped work
 
 - [plasmite](https://github.com/sandover/plasmite) — easy interprocess communication for programs, people, and agents. Messages are plain JSON, in channels that live on disk, so they outlast the programs that send them. Works locally without a broker or daemon, and across machines with the same commands. Libraries for Rust, Python, Go, Node, and C, plus an MCP server for connecting agent teams.
 
 - [ergo](https://github.com/sandover/ergo) — a planning CLI for AI coding agents. Claude Code, Codex, and friends can use ergo to break work into epics and a task graph. Plans are stored as simple, append-only JSONL in your repo. Concurrency-safe, fast, and easy to adopt as a one-liner in AGENTS.md. 50 stars and 9 forks on GitHub.
+
+- [lite3](https://lite3.io) (*maintainer*) — a JSON-compatible binary format that programs can read and change in place, with no parsing step. I contribute performance and correctness work and help prepare releases.
 
 - [superconnect](https://github.com/bitovi/superconnect) (*client project*) — AI-powered code generator tool to create [Figma Code Connect](https://developers.figma.com/docs/code-connect/) mappings. 24 stars on GitHub.
 
