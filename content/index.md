@@ -8,7 +8,7 @@ intro: |
 
   The connecting thread has been innovation: new formats like multi-touch pixel walls, gesture and spatial computing, AR and VR products, and lately, building with and for AI agents.
 
-  I'm open to collaborations -- [Reach out](https://www.linkedin.com/in/sandover).
+  I'm open to new roles, fractional leadership, and consulting. [Reach out](https://www.linkedin.com/in/sandover).
 ---
 
 &nbsp;
@@ -17,15 +17,7 @@ intro: |
 
 ---
 
-# strike valley studio :: consulting
-
-AI tightens the loop between intent and execution. Capturing this advantage requires new approaches. I started [Strike Valley Studio](https://www.strikevalley.studio) to help companies build and adapt for this moment.
-
-If you want to build AI-powered software, rewire workflows for AI, or help your team work differently — [reach out](https://www.linkedin.com/in/sandover).
-
-&nbsp;
-
-## shipped work
+# shipped work
 
 - [plasmite](https://github.com/sandover/plasmite) — easy interprocess communication for programs, people, and agents. Messages are plain JSON, in channels that live on disk, so they outlast the programs that send them. Works locally without a broker or daemon, and across machines with the same commands. Libraries for Rust, Python, Go, Node, and C, plus an MCP server for connecting agent teams.
 
@@ -59,7 +51,7 @@ In a visiting role at [SoftMax](https://softmax.com/), an AI startup doing resea
 
 The most interesting work here was a 0 → 1 exploration of AI-powered coaching for Meta smart glasses. Instead of pre-recorded workouts, we prototyped dynamically-generated audio coaching that adapts to the user's workout in real time. In under a quarter we created new cross-org partnerships, delivered three distinct and detailed product visions, and broke ground on the first functional prototype.
 
-I also led foundational work behind multi-player workouts (“[Supernatural Together](https://www.youtube.com/watch?v=nPbTulVYctA)”) and drove compliance with Washington State’s “My Health My Data” law in close partnership with Meta legal.
+I also led foundational work behind multiplayer workouts (“[Supernatural Together](https://www.youtube.com/watch?v=nPbTulVYctA)”) and drove compliance with Washington State’s “My Health My Data” law in close partnership with Meta legal.
 
 &nbsp;
 
@@ -71,7 +63,9 @@ I also led foundational work behind multi-player workouts (“[Supernatural Toge
 
 **Director of Engineering for Product** at Magnopus. I built the US side of the company’s first product team, starting in the middle of the pandemic.
 
-The goal was not just to ship software (which we did — our AR app & platform OKO was named a [Time Best Invention of 2022](https://time.com/collection/best-inventions-2022/6229833/magnopus-connected-spaces/)) but to establish a durable way of working suited to ongoing product development, as distinct from the cadence of client work. The workflows I put in place helped our new cross-functional teams move quickly and deliver with rigor. 
+The goal was not just to ship software but to establish a durable way of working suited to ongoing product development, as distinct from the cadence of client work. The workflows I put in place helped our new cross-functional teams move quickly and deliver with rigor.
+
+And we did ship: our AR app & platform OKO was named one of [TIME's Best Inventions of 2022](https://time.com/collection/best-inventions-2022/6229833/magnopus-connected-spaces/).
 
 I also designed and led a structured product R&D process around the "spatial office" — how to better integrate in-office and remote work, using spatial awareness. We started with broad cross-functional brainstorming, downselected and matured the strongest ideas, then built in order to learn. Within about 90 days we activated the first prototype, an experiment in lowering barriers to serendipitous collaboration. The system would detect in-office clusters of co-located people and generate a communication channel for them, allowing remote colleagues to hail or join the conversation. 
 
@@ -105,13 +99,13 @@ I drove measurable improvements to core usability and led a radically simpler Me
 
 **Director of Engineering, Client Solutions**. I led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
 
-With less than a tenth of company headcount, the group regularly earned a much larger fraction of company revenue. I contributed individually, defined technical architecture, managed client relationships, and managed the team.
+With less than a tenth of company headcount, the group regularly earned a much larger fraction of company revenue. I contributed individually, defined technical architecture, managed client relationships, and managed the team. The team maintained sustainable workloads, low turnover, and a track record of on-time delivery.
 
 <!-- ![warehouse 1](images/warehouse-1.jpg) -->
 {{< media_grid >}}
-{{< figure src="https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/warehouse-1.jpg" alt="warehouse 1" class="small" >}}
+{{< figure src="https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/warehouse-1.jpg" alt="A curved wall of video screens in the Los Angeles warehouse, with an engineer testing an interactive visualization" class="small" >}}
 <!-- ![warehouse 2](images/warehouse-2.jpg) -->
-{{< figure src="https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/warehouse-2.jpg" alt="warehouse 2" class="small" >}}
+{{< figure src="https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/warehouse-2.jpg" alt="Large pixel walls under test in the darkened Los Angeles warehouse" class="small" >}}
 {{< /media_grid >}}
 
 &nbsp;
@@ -140,9 +134,7 @@ These [UX Design Award-winning](https://ux-design-awards.com/en/gewinner/ibm-wat
 ---
 ## process
 
-The team maintained sustainable workloads, low turnover, and a track record of on-time delivery.
-
-Most of the client work can't be shared, but these videos give a sense of the prototyping process and some of the technical work: realtime data visualization, high-performance distributed rendering, interaction design, and systems integration.
+Most of the client work can't be shared, but this video gives a sense of the prototyping process and some of the technical work: realtime data visualization, high-performance distributed rendering, interaction design, and systems integration.
 
 <!-- pixel manifold  -->
 <!-- disabled video: vimeo_narrow 553837077 -->
@@ -211,8 +203,8 @@ Three people built the whole thing at the Accenture Technology Labs. We also wro
 
 I contributed to every layer: hardware prototyping, patented computer vision algorithms, physical enclosure design, a 60fps clustered rendering framework in C++/DirectX, and applications built on top of it.
 
-![wall](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/ohare_wall_panorama.jpg)
-![wall 2](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/wall-image-chad.jpg)
+![The Wall at O'Hare International Airport, with travelers stopping to use it](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/ohare_wall_panorama.jpg)
+![People pointing at and touching data on the Wall](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/wall-image-chad.jpg)
 
 
 ## wall :: publications & coverage
@@ -258,7 +250,7 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 
 ## art :: sagrada perihelia
 
-An experiment in buoyant architecture, this piece was created for Burning Man 2019 and partly supported by a [Black Rock City Honorarium Grant](https://burningman.org/about/history/brc-history/event-archives/2019-event-archive/2019-art-installations/). The larger balloon is 8 feet in diameter and lit from inside by a large LED filament we created. The hundred other balloons are also lit from within by LEDs, but the delicate visual effect of this doesn't photograph well. Guess you had to be there! :) More details available at the [art project blog/newsletter](https://kraken.substack.com/). (On the landing page, click "Let me read it first".)
+An experiment in buoyant architecture, this piece was created for Burning Man 2019 and partly supported by a [Black Rock City Honorarium Grant](https://burningman.org/about/history/brc-history/event-archives/2019-event-archive/2019-art-installations/). The larger balloon is 8 feet in diameter and lit from inside by a large LED filament we created. The hundred other balloons are also lit from within by LEDs, but the delicate visual effect of this doesn't photograph well. Guess you had to be there! :) More details available at the [art project blog/newsletter](https://kraken.substack.com/).
 
 <!-- these don't work and it's confusing -->
 <!-- ![detail](kraken-detail.jpg) -->
