@@ -149,7 +149,7 @@ With less than a tenth of company headcount, the group regularly earned a much l
 ## ibm watson experience centers
 
 {{< vimeo_narrow 1255328444 >}}
-[*IBM Watson Experience Centers*](https://vimeo.com/1255328444) — Oblong Industries, 2015–16.
+I led the engineering team at Oblong. [At 0:19](https://vimeo.com/1255328444#t=19s), you can see how we used three walls to tell one story.
 {{< /vimeo_narrow >}}
 
 The Client Solutions team's flagship work: a series of IBM Watson Experience Centers in New York, San Francisco, Cambridge, and Munich. IBM used them to educate customers and constituents about machine learning — through dynamic, interactive visualizations and experiential setpieces.
