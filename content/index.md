@@ -148,7 +148,7 @@ With less than a tenth of company headcount, the group regularly earned a much l
 ---
 ## ibm watson experience centers
 
-{{< vimeo_narrow 1255328444 >}}
+{{< vimeo_narrow 1255328444 "" "/images/watson-room.jpg" "IBM Watson Experience Centers" >}}
 I led Oblong’s Client Solutions engineering team. [At 0:19](https://vimeo.com/1255328444#t=19s), you can see how we used three walls to tell one story.
 {{< /vimeo_narrow >}}
 
