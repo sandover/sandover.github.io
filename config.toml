@@ -61,3 +61,12 @@ url = "https://www.linkedin.com/in/sandover"
 icon = "fab fa-github"
 title = "GitHub"
 url = "https://github.com/sandover"
+
+# Treat the existing homepage as a branch so Hugo can render the review page.
+[[module.mounts]]
+source = "content/index.md"
+target = "content/_index.md"
+
+[[module.mounts]]
+source = "content/preview"
+target = "content/preview"

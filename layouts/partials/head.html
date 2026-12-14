@@ -1,4 +1,16 @@
 <head>
+  {{- if .Params.review }}
+    <meta name="robots" content="noindex" />
+    <style>
+      .post__content { max-width: 92rem; margin: auto; }
+      .post__content > p { max-width: 66ch; margin: 1.2em auto; line-height: 1.62; }
+      .post__content > p:first-child { font-size: 2.25rem; max-width: 53ch; }
+      .post__content h2, .post__content h3 { max-width: 64rem; margin: 2.4em auto 1em; line-height: 1.35; }
+      .post__content figure { margin: 2em auto; }
+      .post__content figure img { display: block; width: 100%; height: auto; }
+      .post__content figcaption p { font-size: 1.55rem; text-align: center; margin: .7em auto; }
+    </style>
+  {{- end }}
   <title>
     {{ if (eq .Site.Params.reversepagetitle true) }}
       {{ with .Title }}
