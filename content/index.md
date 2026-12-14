@@ -205,6 +205,10 @@ Most of the client work can't be shared, but this video gives a sense of the pro
 
 Oblong's clients came to rely on it, and it was [made available to the public](https://web.archive.org/web/20140702024803/http://greenhouse.oblong.com/) as well. The Client Solutions team used Greenhouse in production for over 5 years.
 
+{{< vimeo_narrow 1255266211 >}}
+[*Introducing Greenhouse*](https://vimeo.com/1255266211) — video by Oblong Industries, 2013.
+{{< /vimeo_narrow >}}
+
 <!-- disabled video: vimeo_narrow 553841461 -->
 <!-- disabled video: vimeo_narrow 553837636 -->
 
