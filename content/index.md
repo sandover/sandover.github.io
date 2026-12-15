@@ -121,11 +121,7 @@ Mezzanine was a flexible digital canvas — multiple data streams in any layout,
 
 I drove measurable improvements to core usability and led a radically simpler Mezzanine edition from concept to shipping in six months. That simpler edition served end users and made Mezzanine a better fit alongside Cisco's videoconferencing endpoints.
 
-&nbsp;
-
-&nbsp;
-
-## client solutions
+## client solutions {.oblong-section}
 
 **Director of Engineering, Client Solutions**. I led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
 
@@ -138,12 +134,7 @@ With less than a tenth of company headcount, the group regularly earned a much l
 {{< figure src="https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/warehouse-2.jpg" alt="Large pixel walls under test in the darkened Los Angeles warehouse" class="small" >}}
 {{< /media_grid >}}
 
-&nbsp;
-
-&nbsp;
-
-
-## ibm watson experience centers
+## ibm watson experience centers {.oblong-section}
 
 {{< vimeo_narrow 1255328444 "" "/images/watson-room.jpg" "IBM Watson Experience Centers" >}}
 I led Oblong’s Client Solutions engineering team. [At 0:19](https://vimeo.com/1255328444#t=19s), you can see how we used three walls to tell one story.
@@ -158,11 +149,7 @@ These [UX Design Award-winning](https://ux-design-awards.com/en/gewinner/ibm-wat
 <!-- disabled video: vimeo_narrow 554046018 -->
 
 
-&nbsp;
-
-&nbsp;
-
-## process
+## process {.oblong-section}
 
 Most of the client work can't be shared, but this video gives a sense of the prototyping process and some of the technical work: realtime data visualization, high-performance distributed rendering, interaction design, and systems integration.
 
@@ -192,11 +179,7 @@ Most of the client work can't be shared, but this video gives a sense of the pro
 
 {{< vimeo_narrow 410829575 />}}
 
-&nbsp;
-
-&nbsp;
-
-## greenhouse sdk
+## greenhouse sdk {.oblong-section}
 
 **Software Engineer**. I was a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
 
@@ -211,11 +194,7 @@ Oblong's clients came to rely on it, and it was [made available to the public](h
 
 {{< vimeo_narrow 414911392 />}}
 
-&nbsp;
-
-&nbsp;
-
-## saudi aramco
+## saudi aramco {.oblong-section}
 
 {{< vimeo_narrow 280249075 "right small" />}}
 
