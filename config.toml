@@ -9,7 +9,7 @@ ignoreLogs = ['warning-home-page-is-leaf-bundle']
 title = "Brandon Harvey"
 author = "Brandon Harvey"
 description = """
-technology & product leader · software builder · pasadena
+product & engineering leader · hands-on builder · pasadena
 """
 # profilePicture = "images/glitch-crab.png"
 profilePicture = "svg/sun-solid.svg"

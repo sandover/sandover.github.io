@@ -1,12 +1,12 @@
 ---
-title: "Brandon Harvey: technology and product leader, Pasadena"
+title: "Brandon Harvey: product and engineering leader, Pasadena"
 date: 2022-05-18T11:29:03-07:00
 draft: false
 toc: true
 intro: |
-  I've spent 25 years working different sides of the software craft: invention, design, engineering, team leadership, and product management.
+  **I discover the practical value in new technology, and build version one.**
 
-  The connecting thread has been innovation: new formats like multi-touch pixel walls, gesture and spatial computing, AR and VR products, and lately, building with and for AI agents.
+  I've spent more than 20 years as a product and engineering leader in emerging technology: multi-touch pixel walls before the iPhone, gesture and spatial computing, AR and VR, and now AI agents. I've co-invented pioneering, patented systems, built the team behind a TIME Best Invention, and helped companies chart the path to what's next.
 
   I'm open to new roles, fractional leadership, and consulting. [Reach out](https://www.linkedin.com/in/sandover).
 ---
@@ -20,25 +20,11 @@ intro: |
 
 **Director of AI Enablement** at Fourier Partners.
 
-For a global sports data company, we interviewed more than 30 people, from engineers to executives, about how their technology organization works. I synthesized the interviews and wrote much of the final report: a two-year plan to turn the company into a platform business, covering product strategy, ownership and decision-making, offshore delivery, and AI adoption across the company.
+For a global sports data company, we interviewed more than 30 people, from engineers to executives, about how their technology organization works. I synthesized the interviews and coauthored a two-year plan to turn the company into a platform business, covering product strategy, ownership and decision-making, and AI adoption across the company.
 
-For a healthcare marketing agency, I co-developed a system that manages the connections between marketing claims and medical source material. It has three parts: a Node and Postgres back end on Google Cloud, an Adobe Acrobat plugin for creating and managing annotations and the links between documents, and a web app.
+For a healthcare marketing agency, I co-developed a system that manages the connections between marketing claims and medical source material. It includes an Adobe Acrobat plugin for annotating documents and linking them, which a client pilot team was using three months in.
 
-I also designed and built the system's agentic document pipeline. It reads the notes in a PDF's margins, finds the passages they point to, and locates the same passages in a newer version of the document, using OCR and semantic matching. To harden it for production, I built evals to measure its accuracy, observability and cost tracking, and a visualizer for reviewing its work.
-
-&nbsp;
-
-&nbsp;
-
----
-
-# consulting
-
-As an independent consultant, I worked with two parts of [Keyloop](https://www.keyloop.com), which makes software for car dealers and manufacturers.
-
-For the product organization, I interviewed product managers about how they work, then gave a talk on AI and the PM job to the whole product org, including the CTO and CPO. It covered a few core concepts for thinking clearly about AI, where the technology is headed, and how to use it on the hard parts of product work.
-
-For the Chief Revenue Officer, I interviewed 16 people, from individual sellers to the CIO, about where AI could help. The report traced how a deal moves through the company, showed where sellers lose time (and sometimes deals), and recommended two first projects, the groundwork needed to make them succeed, and six decisions for leadership.
+I also built the system's agentic document pipeline. It uses model intelligence (as well as traditional OCR and semantic matching) to connect PDF contents, PDF marginalia, and reference material, across different versions of the same document. To harden it for production, I built evals, observability, and cost tracking, then optimized the pipeline for a 13x speedup.
 
 &nbsp;
 
@@ -46,27 +32,40 @@ For the Chief Revenue Officer, I interviewed 16 people, from individual sellers 
 
 ---
 
-# shipped work
+# consulting & independent projects
 
-- [plasmite](https://github.com/sandover/plasmite) — easy interprocess communication for programs, people, and agents. Messages are plain JSON, in channels that live on disk, so they outlast the programs that send them. Works locally without a broker or daemon, and across machines with the same commands. Libraries for Rust, Python, Go, Node, and C, plus an MCP server for connecting agent teams.
+Since 2025 I've worked on my own, heavily focused on AI: helping organizations navigate the current environment, building solutions, and making AI tools as accelerants.
 
-- [ergo](https://github.com/sandover/ergo) — a planning CLI for AI coding agents. Claude Code, Codex, and friends can use ergo to break work into epics and a task graph. Plans are stored as simple, append-only JSONL in your repo. Concurrency-safe, fast, and easy to adopt as a one-liner in AGENTS.md. 50 stars and 9 forks on GitHub.
+## keyloop
 
-- [lite3](https://lite3.io) (*maintainer*) — a JSON-compatible binary format that programs can read and change in place, with no parsing step. I contribute performance and correctness work and help prepare releases.
+[Keyloop](https://www.keyloop.com) makes software for car dealers and manufacturers. It wanted to know where AI could help the sales organization. In three weeks I interviewed 16 people across four regions, from individual sellers to the C-suite. I studied the mechanics of sales and delivery, and created a report recommending pilot projects, approaches, and key leadership decisions.
 
-- [superconnect](https://github.com/bitovi/superconnect) (*client project*) — AI-powered code generator tool to create [Figma Code Connect](https://developers.figma.com/docs/code-connect/) mappings. 24 stars on GitHub.
-
-
-&nbsp;
+For the product organization, I delivered a talk, based on interviews with product managers, explaining the ongoing evolution of product work in the age of AI. In my talks, I seek to combine a clear picture of the current landscape, a sketch of the future landscape, and a toolbox of immediately applicable practical skills.
 
 &nbsp;
 
----
 
-# softmax
+## softmax
 
-In a visiting role at [SoftMax](https://softmax.com/), an AI startup doing research in Reinforcement Learning and alignment, I focused on human learning problems: how the research team exchanges ideas and learns from each other, and how newcomers get started on the platform. I built internal collaboration tools and pedagogical Python notebooks that shortened the path from cold start to real RL experiment.
+[Softmax](https://softmax.com/) is a San Francisco startup researching reinforcement learning and AI alignment. In a visiting role, I worked on how people there learn. I built an AI-powered app for the research team to find, share and discuss papers, and interactive Python notebooks that shortened the path from a cold start to a first real experiment on the platform.
 
+&nbsp;
+
+## tools for working with AI agents
+
+I currently build software every day. These open-source tools came out of that work.
+
+{{< figure src="https://raw.githubusercontent.com/sandover/plasmite/main/docs/images/ui/pool-map.gif" alt="plasmite's map view: four message channels drawn as rings, filling as messages arrive" class="right small" >}}
+
+[plasmite](https://github.com/sandover/plasmite) is the simplest, most pleasant, most flexible way for programs, people and agents to exchange JSON messages. Agents can use it directly through MCP. There are libraries for Rust, Python, Go, Node and C, and a fast, robust CLI.
+
+[ergo](https://github.com/sandover/ergo) is a lightweight task backlog tool for coding agents. On long plans, agents still tend to skip steps, redo finished work, or declare victory early. With ergo, you and your agents can agree ahead of time not just what "done" looks like, but the path to get there. Over the past year, I've consistently found this leads to better results.
+
+![ergo in the terminal: a plan grouped into epics, with each task's status](https://raw.githubusercontent.com/sandover/ergo/main/docs/img/ergo-list-screenshot.png)
+
+[superconnect](https://github.com/bitovi/superconnect), built for [Bitovi](https://www.bitovi.com), uses AI to generate [Figma Code Connect](https://developers.figma.com/docs/code-connect/) mappings, which link a design system's components in Figma to the React or Angular code that implements them. We demonstrated it to Figma.
+
+I'm also a maintainer of [lite3](https://lite3.io), a JSON-compatible binary format that programs can read and change in place, with no parsing step.
 
 &nbsp;
 
@@ -78,11 +77,11 @@ In a visiting role at [SoftMax](https://softmax.com/), an AI startup doing resea
 
 {{< figure src="images/supernatural-hero.jpg" alt="supernatural" class="right small" >}}
 
-**Product Manager** at Supernatural (VR fitness, acquired by Meta).
+**Product Manager** at Supernatural, a VR fitness app that Meta acquired. I was its technical product manager, owning platform, tools, and infrastructure before and during the acquisition.
 
-The most interesting work here was a 0 → 1 exploration of AI-powered coaching for Meta smart glasses. Instead of pre-recorded workouts, we prototyped dynamically-generated audio coaching that adapts to the user's workout in real time. In under a quarter we created new cross-org partnerships, delivered three distinct and detailed product visions, and broke ground on the first functional prototype.
+The most interesting question I worked on: could Supernatural's fitness approach be translated out of VR onto smart glasses, with no headset and no screen? Instead of pre-recorded workouts, we explored audio coaching generated in real time, adapting to your workout as it happens. With Supernatural's coaches, designers, and Meta collaborators across the company, I developed workable product visions for running, strength training and healthy habits in under a quarter, along with a working prototype.
 
-I also led foundational work behind multiplayer workouts (“[Supernatural Together](https://www.youtube.com/watch?v=nPbTulVYctA)”) and drove compliance with Washington State’s “My Health My Data” law in close partnership with Meta legal.
+Within the VR product, I led various efforts, including the tools, content workflows, and back end for [Supernatural Together](https://www.youtube.com/watch?v=nPbTulVYctA), the app's first multiplayer workouts feature, which launched in 2024. I also owned the migration of Supernatural's complex music licensing and royalty-payment system onto Meta's internal stack. And I led compliance with Washington State's My Health My Data law, working closely with Meta legal.
 
 &nbsp;
 
@@ -92,15 +91,15 @@ I also led foundational work behind multiplayer workouts (“[Supernatural Toget
 ---
 # magnopus :: product engineering
 
-**Director of Engineering for Product** at Magnopus. I built the US side of the company’s first product team, starting in the middle of the pandemic.
+{{< vimeo_narrow 910167214 "right small" >}}
+[*OKO by Magnopus*](https://vimeo.com/910167214), the product my team built. Video by Magnopus, 2024.
+{{< /vimeo_narrow >}}
 
-The goal was not just to ship software but to establish a durable way of working suited to ongoing product development, as distinct from the cadence of client work. The workflows I put in place helped our new cross-functional teams move quickly and deliver with rigor.
+**Director of Software Engineering, Product** at Magnopus. The studio was built around client work, but wanted to create products of its own. I started in the middle of the pandemic and grew a product team from 0 to 15 people: engineers, designers, QA and product.
 
-And we did ship: our AR app & platform OKO was named one of [TIME's Best Inventions of 2022](https://time.com/collection/best-inventions-2022/6229833/magnopus-connected-spaces/).
+That team built OKO, an augmented reality app and platform for "connected spaces": real world environments which have an exact digital twin. Eight months before launch, I helped lead hard scope calls, such as moving mobile development to Unity, borrowing engineers from the studio, and cutting features that put the launch at risk. OKO shipped in October 2022, and TIME named it one of the [Best Inventions of 2022](https://time.com/collections/best-inventions-2022/6229833/magnopus-connected-spaces/).
 
-I also designed and led a structured product R&D process around the "spatial office" — how to better integrate in-office and remote work, using spatial awareness. We started with broad cross-functional brainstorming, downselected and matured the strongest ideas, then built in order to learn. Within about 90 days we activated the first prototype, an experiment in lowering barriers to serendipitous collaboration. The system would detect in-office clusters of co-located people and generate a communication channel for them, allowing remote colleagues to hail or join the conversation. 
-
-We explored several prototypes this way. None shipped as products, but the process worked and we learned what we needed to.
+I also led prototyping and discovery for a product in the domain of hybrid work, treating the office itself as a "connected space". Within about 90 days our first prototype was running: it noticed colleagues grouping together in the office and provided ways for remote colleagues to join or hail them.
 
 &nbsp;
 
@@ -115,17 +114,17 @@ We explored several prototypes this way. None shipped as products, but the proce
 Early version of Mezzanine circa 2015.
 {{< /vimeo_narrow >}}
 
-**Product Manager for Mezzanine**, an immersive meeting product that let distributed teams connect their rooms and collaborate as if in the same space.
+**Product Manager for Mezzanine**, as part of the product team. Mezzanine elevated a meeting room into a live, shared workspace -- a large canvas of pixels where multiple laptop screens, video call streams, whiteboard snapshots, and images could exist side by side. Mezzanine took the concept of the war room or situation room, modernized it, and made it possible for any meeting and any team. As many as ten Mezzanine rooms could be synchronized together, providing rich collaboration opportunities for remote teams. Customers included many Fortune 500s and NASA.
 
-Mezzanine was a flexible digital canvas — multiple data streams in any layout, integrated with digital and analog whiteboards and a range of videoconferencing systems. It found a market with a long list of Fortune 500 customers and featured forms of interaction unique in this product category.
+As the owner of Mezzanine UX, I set an early goal of making the product more approachable for first-time users. By working in close partnership with UX research and design, we cut novice users' task times 3x and more. Later I championed an even simpler version of Mezzanine, which integrated more tightly with leading videoconferencing systems and provided a path to cheaper rooms sold in higher volumes on a partnership model.
 
-I drove measurable improvements to core usability and led a radically simpler Mezzanine edition from concept to shipping in six months. That simpler edition served end users and made Mezzanine a better fit alongside Cisco's videoconferencing endpoints.
+Memento was a potential new Oblong product which would have offered a live searchable record of every Mezzanine meeting. I led this effort from a design sprint in late 2019 to prototyping and product iteration in early 2020, until March 2020 halted company operations.
 
 ## client solutions {.oblong-section}
 
-**Director of Engineering, Client Solutions**. I led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
+**Engineering Manager, Client Solutions**. I hired and led a team of 8 to 15 engineers and designers that built immersive rooms for IBM, McKinsey, ESPN and Saudi Aramco: walls of screens, up to 100 million pixels, that responded to touch, pointing, voice and where people stood.
 
-With less than a tenth of company headcount, the group regularly earned a much larger fraction of company revenue. I contributed individually, defined technical architecture, managed client relationships, and managed the team. The team maintained sustainable workloads, low turnover, and a track record of on-time delivery.
+With 10% of the company's people, we earned 25% of its revenue. I set the technical architecture, managed the clients and the team, and still wrote code.
 
 <!-- ![warehouse 1](images/warehouse-1.jpg) -->
 {{< media_grid >}}
@@ -137,19 +136,17 @@ With less than a tenth of company headcount, the group regularly earned a much l
 ## ibm watson experience centers {.oblong-section}
 
 {{< vimeo_narrow 1255328444 "" "/images/watson-room.jpg" "IBM Watson Experience Centers" >}}
-I led Oblong’s Client Solutions engineering team. [At 0:19](https://vimeo.com/1255328444#t=19s), you can see how we used three walls to tell one story.
+IBM's center at Astor Place, New York: a 41-foot wall, and a room wrapped in 45 screens.
 {{< /vimeo_narrow >}}
 
-The Client Solutions team's flagship work: a series of IBM Watson Experience Centers in New York, San Francisco, Cambridge, and Munich. IBM used them to educate customers and constituents about machine learning — through dynamic, interactive visualizations and experiential setpieces.
+The Client Solutions team's flagship work: a series of IBM Watson Experience Centers in New York, Cambridge, San Francisco, Austin and Munich, which drew more than 15,000 visitors. IBM used them to show customers what machine learning could do, through interactive visualizations on large pixel walls and in immersion rooms. People interacted by touch, pointing, voice, and where they physically stood.
 
-The centers featured large pixel walls and immersion rooms in various configurations. Interaction happened via touch, spatial pointing devices, voice, and proximity.
-
-These [UX Design Award-winning](https://ux-design-awards.com/en/gewinner/ibm-watson-experience-centers) collaborations with IBM and partners like [Local Projects](https://www.localprojects.com/) were prototyped and developed at our warehouse in Los Angeles, in C++ and OpenGL.
+These collaborations with IBM and partners like [Local Projects](https://www.localprojects.com/), [nominated for a 2018 UX Design Award](https://ux-design-awards.com/en/gewinner/ibm-watson-experience-centers), were prototyped and developed at our warehouse in Los Angeles, in C++ and OpenGL.
 
 <!-- disabled video: vimeo_narrow 554046018 -->
 
 
-## process {.oblong-section}
+## prototyping {.oblong-section}
 
 Most of the client work can't be shared, but this video gives a sense of the prototyping process and some of the technical work: realtime data visualization, high-performance distributed rendering, interaction design, and systems integration.
 
@@ -177,13 +174,15 @@ Most of the client work can't be shared, but this video gives a sense of the pro
 <!-- McK -->
 <!-- disabled video: vimeo_narrow 554158410 -->
 
-{{< vimeo_narrow 410829575 />}}
+{{< vimeo_narrow 410829575 >}}
+A 2016 study: three years of sales data, in 13 dimensions, wrapped around a sphere to reveal trends and outliers.
+{{< /vimeo_narrow >}}
 
 ## greenhouse sdk {.oblong-section}
 
-**Software Engineer**. I was a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
+**Lead Software Engineer**. I was a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
 
-Oblong's clients came to rely on it, and it was [made available to the public](https://web.archive.org/web/20140702024803/http://greenhouse.oblong.com/) as well. The Client Solutions team used Greenhouse in production for over 5 years.
+The Client Solutions team adopted Greenhouse for internal use on client projects for over 5 years. Oblong's clients also came to rely on it, and we [made Greenhouse available to the public](https://web.archive.org/web/20140702024803/http://greenhouse.oblong.com/) as well.
 
 {{< vimeo_narrow 1255266211 >}}
 [*Introducing Greenhouse*](https://vimeo.com/1255266211) — video by Oblong Industries, 2013.
@@ -192,7 +191,9 @@ Oblong's clients came to rely on it, and it was [made available to the public](h
 <!-- disabled video: vimeo_narrow 553841461 -->
 <!-- disabled video: vimeo_narrow 553837636 -->
 
-{{< vimeo_narrow 414911392 />}}
+{{< vimeo_narrow 414911392 >}}
+Built with Greenhouse: gesture-controlled 3D views of brain structure and activity, for UCSF and Lawrence Berkeley National Laboratory, 2013.
+{{< /vimeo_narrow >}}
 
 ## saudi aramco {.oblong-section}
 
@@ -221,19 +222,20 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 
 
 ## wall :: publications & coverage
-- [O'Hare Gets Interactive Screen](https://www.wired.com/2006/05/ohare-gets-inte/), Wired, 2006 
-- [Accenture Pushes the Interactive Wall](https://web.archive.org/web/20210924235623/https://www.zdnet.com/pictures/photos-accenture-pushes-the-interactive-wall/), ZDNet, 2006
-- [New Accenture Technology Lands at O’Hare International Airport](https://web.archive.org/web/20230924004554/https://newsroom.accenture.com/news/new-accenture-technology-lands-at-ohare-international-airport.htm), Accenture press release, 2006  
-- [Minority Report Touch Screen Now Available](https://www.thegenretraveler.com/sci-fi/minority-report-touch-screen-now-available/), The Genre Traveler, 2006  
-- [Accenture's Serious Games](https://web.archive.org/web/20240128120207/https://www.elianealhadeff.com/2009/10/accentures-serious-games.html), 2009 
+- [O'Hare Gets Interactive Screen](https://www.wired.com/2006/05/ohare-gets-inte/), Wired, 2006
+- [New Accenture Technology Lands at O’Hare International Airport](https://web.archive.org/web/20230924004554/https://newsroom.accenture.com/news/new-accenture-technology-lands-at-ohare-international-airport.htm), Accenture press release, 2006
 - [HCI research at Accenture Technology Labs](https://dl.acm.org/doi/10.1145/1358628.1358901)
 
-## WhiteSpace
+&nbsp;
 
-In 2008 I built WhiteSpace, a shared canvas where people could work on documents and sketch together.
+&nbsp;
+
+## whitespace
+
+In 2008 I invented and built WhiteSpace, a zoomable shared canvas. People in different places could sketch, drop in Office files, and see each other's edits live, on PCs, touchscreens or pen tablets. Accenture piloted it at its development center in India, and it earned a US patent. It was a precursor to the likes of Miro, Mural and FigJam.
 
 {{< vimeo_narrow 1255240228 />}}
- 
+
 &nbsp;
 
 &nbsp;
