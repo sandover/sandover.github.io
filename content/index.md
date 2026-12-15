@@ -15,7 +15,6 @@ intro: |
 
 &nbsp;
 
----
 
 # fourier partners
 
@@ -126,7 +125,6 @@ I drove measurable improvements to core usability and led a radically simpler Me
 
 &nbsp;
 
----
 ## client solutions
 
 **Director of Engineering, Client Solutions**. I led an interdisciplinary team of engineers and designers who created a series of immersive environments for clients including IBM, McKinsey, and ESPN — interactive spatial experiences at massive scale, 100 million pixels rendered in realtime.
@@ -145,7 +143,6 @@ With less than a tenth of company headcount, the group regularly earned a much l
 &nbsp;
 
 
----
 ## ibm watson experience centers
 
 {{< vimeo_narrow 1255328444 "" "/images/watson-room.jpg" "IBM Watson Experience Centers" >}}
@@ -165,7 +162,6 @@ These [UX Design Award-winning](https://ux-design-awards.com/en/gewinner/ibm-wat
 
 &nbsp;
 
----
 ## process
 
 Most of the client work can't be shared, but this video gives a sense of the prototyping process and some of the technical work: realtime data visualization, high-performance distributed rendering, interaction design, and systems integration.
@@ -200,7 +196,6 @@ Most of the client work can't be shared, but this video gives a sense of the pro
 
 &nbsp;
 
----
 ## greenhouse sdk
 
 **Software Engineer**. I was a principal architect and maintainer of Greenhouse, a C++ creative coding SDK built atop Oblong's g-speak spatial operating platform. Greenhouse gave developers more approachable abstractions and faster time-to-joy than g-speak itself.
@@ -220,7 +215,6 @@ Oblong's clients came to rely on it, and it was [made available to the public](h
 
 &nbsp;
 
----
 ## saudi aramco
 
 {{< vimeo_narrow 280249075 "right small" />}}
@@ -310,7 +304,6 @@ An experiment in buoyant architecture, this piece was created for Burning Man 20
 &nbsp;
 
 
----
 ## music
 
 ==> Listen to [the cassandras](https://open.spotify.com/artist/1TagTPPJb4jhUliMdF8yik?si=V0QvhnYlQsa93vApsOKwJA) on Spotify.
@@ -322,7 +315,6 @@ An experiment in buoyant architecture, this piece was created for Burning Man 20
 &nbsp;
 
 
----
 ## blog
 
 A little blogging from time to time, [as a treat](https://kraken.substack.com).
@@ -330,5 +322,3 @@ A little blogging from time to time, [as a treat](https://kraken.substack.com).
 &nbsp;
 
 &nbsp;
-
----
