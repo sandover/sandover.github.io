@@ -206,7 +206,9 @@ An immersive geology visualization and simulation application built on Oblong's 
 
 
 ---
-# accenture :: interactive wall
+# accenture
+
+## interactive wall {#accenture--interactive-wall}
 
 "The Wall" was the earliest multi-touch, high-performance pixel wall to see daily use in public. Deployed at O’Hare, JFK, and other airports beginning in 2006, less than two years after inception. Some of these systems stayed operational for nearly 10 years.
 
@@ -225,6 +227,12 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 - [Minority Report Touch Screen Now Available](https://www.thegenretraveler.com/sci-fi/minority-report-touch-screen-now-available/), The Genre Traveler, 2006  
 - [Accenture's Serious Games](https://web.archive.org/web/20240128120207/https://www.elianealhadeff.com/2009/10/accentures-serious-games.html), 2009 
 - [HCI research at Accenture Technology Labs](https://dl.acm.org/doi/10.1145/1358628.1358901)
+
+## WhiteSpace
+
+In 2008 I built WhiteSpace, a shared canvas where people could work on documents and sketch together.
+
+{{< vimeo_narrow 1255240228 />}}
  
 &nbsp;
 
