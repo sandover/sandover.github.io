@@ -184,6 +184,8 @@ A 2016 study: three years of sales data, in 13 dimensions, wrapped around a sphe
 
 The Client Solutions team adopted Greenhouse for internal use on client projects for over 5 years. Oblong's clients also came to rely on it, and we [made Greenhouse available to the public](https://web.archive.org/web/20140702024803/http://greenhouse.oblong.com/) as well.
 
+I also created the first JavaScript bindings for g-speak and Greenhouse, so developers and designers could build on the platform without writing C++.
+
 {{< vimeo_narrow 1255266211 >}}
 [*Introducing Greenhouse*](https://vimeo.com/1255266211) — video by Oblong Industries, 2013.
 {{< /vimeo_narrow >}}
