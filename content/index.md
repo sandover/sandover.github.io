@@ -15,7 +15,6 @@ intro: |
 
 &nbsp;
 
-
 # fourier partners
 
 **Director of AI Enablement** at Fourier Partners.
@@ -42,14 +41,9 @@ Since 2025 I've worked on my own, heavily focused on AI: helping organizations n
 
 For the product organization, I delivered a talk, based on interviews with product managers, explaining the ongoing evolution of product work in the age of AI. In my talks, I seek to combine a clear picture of the current landscape, a sketch of the future landscape, and a toolbox of immediately applicable practical skills.
 
-&nbsp;
-
-
 ## softmax
 
 [Softmax](https://softmax.com/) is a San Francisco startup researching reinforcement learning and AI alignment. In a visiting role, I worked on how people there learn. I built an AI-powered app for the research team to find, share and discuss papers, and interactive Python notebooks that shortened the path from a cold start to a first real experiment on the platform.
-
-&nbsp;
 
 ## tools for working with AI agents
 
@@ -86,7 +80,6 @@ Within the VR product, I led various efforts, including the tools, content workf
 &nbsp;
 
 &nbsp;
-
 
 ---
 # magnopus :: product engineering
@@ -144,7 +137,6 @@ The Client Solutions team's flagship work: a series of IBM Watson Experience Cen
 These collaborations with IBM and partners like [Local Projects](https://www.localprojects.com/), [nominated for a 2018 UX Design Award](https://ux-design-awards.com/en/gewinner/ibm-watson-experience-centers), were prototyped and developed at our warehouse in Los Angeles, in C++ and OpenGL.
 
 <!-- disabled video: vimeo_narrow 554046018 -->
-
 
 ## prototyping {.oblong-section}
 
@@ -207,7 +199,6 @@ An immersive geology visualization and simulation application built on Oblong's 
 
 &nbsp;
 
-
 ---
 # accenture
 
@@ -222,15 +213,10 @@ I contributed to every layer: hardware prototyping, patented computer vision alg
 ![The Wall at O'Hare International Airport, with travelers stopping to use it](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/ohare_wall_panorama.jpg)
 ![People pointing at and touching data on the Wall](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/wall-image-chad.jpg)
 
-
 ## wall :: publications & coverage
 - [O'Hare Gets Interactive Screen](https://www.wired.com/2006/05/ohare-gets-inte/), Wired, 2006
 - [New Accenture Technology Lands at O’Hare International Airport](https://web.archive.org/web/20230924004554/https://newsroom.accenture.com/news/new-accenture-technology-lands-at-ohare-international-airport.htm), Accenture press release, 2006
 - [HCI research at Accenture Technology Labs](https://dl.acm.org/doi/10.1145/1358628.1358901)
-
-&nbsp;
-
-&nbsp;
 
 ## whitespace
 
@@ -249,11 +235,9 @@ In 2008 I invented and built WhiteSpace, a zoomable shared canvas. People in dif
 - [South by Southwest (SXSW)](https://schedule.sxsw.com/2017/events/PP65572), 2017
 - [Things You Might Not Know About AI (But Should)](https://community.maivencollective.com/c/expert-workshops-discussions/things-you-might-not-know-about-ai-but-should-3ceed328-2390-4cb3-8db5-8d6a46dd7b9a), Maiven Collective, 2025
 
-
 &nbsp;
 
 &nbsp;
-
 
 ---
 # education
@@ -262,11 +246,9 @@ In 2008 I invented and built WhiteSpace, a zoomable shared canvas. People in dif
 - University of Utah, Computer Science, Bachelor of Science
 - University of Utah, English, Bachelor of Arts
 
-
 &nbsp;
 
 &nbsp;
-
 
 ---
 # beyond work
@@ -285,31 +267,10 @@ An experiment in buoyant architecture, this piece was created for Burning Man 20
 ![detail](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/kraken-detail.jpg)
 ![dawn 2](https://media.githubusercontent.com/media/sandover/sandover.github.io/main/static/images/kraken-dawn-2.jpg)
 
-
-
-
-
-
-&nbsp;
-
-&nbsp;
-
-
 ## music
 
 ==> Listen to [the cassandras](https://open.spotify.com/artist/1TagTPPJb4jhUliMdF8yik?si=V0QvhnYlQsa93vApsOKwJA) on Spotify.
 
-
-
-&nbsp;
-
-&nbsp;
-
-
 ## blog
 
 A little blogging from time to time, [as a treat](https://kraken.substack.com).
-
-&nbsp;
-
-&nbsp;
